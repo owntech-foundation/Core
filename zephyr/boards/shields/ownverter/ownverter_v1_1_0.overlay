@@ -218,8 +218,8 @@
 			sensor-name = "I_HIGH";
 			default-adc = "ADC_2";
 			default-order = <3>;
-			default-gain = <0x3c19ae92>; /* 0.00938, mean of the production calibrations of three v1.1.1 boards; sign as before (reads -I, applications negate it) */
-			default-offset = <0xc19dd70a>; /* -19.73 */
+			default-gain = <0xbc19ae92>; /* -0.00938, mean of the production calibrations of three v1.1.1 boards; negative: I_HIGH reads +I, like a calibrated board (Core-staging#17) */
+			default-offset = <0x419dd70a>; /* +19.73 */
 			sensor-conv-type = "LINEAR";
 			i-high-adc1 {
 				io-channels = <&adc1 9>;
